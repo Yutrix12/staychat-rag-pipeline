@@ -1,0 +1,9 @@
+venv/
+env/
+ENV/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+chroma_hotel_db/
+.vscode/
